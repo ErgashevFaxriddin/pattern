@@ -16,7 +16,7 @@ def first_view(request):
 
 
 def second_view(request):
-    html = """
+    html = """  
 
     <h1>Second</h1>
     <h2>second</h2>
