@@ -6,7 +6,10 @@ def first_view(request):
 
     <h1>Hello Django\nHow're you Django</h1>
     <h2>Main</h2>
-    <a href="second/"> second page >> </a>
+    <a href="second/"> second page >> </a><br>
+    <a href="pages/computers"> Computers page >> </a><br>
+    <a href="pages/telephones"> telephones page >> </a><br>
+    <a href="pages/watches"> watches page >> </a>
 
     """
     return HttpResponse(html)
@@ -27,7 +30,7 @@ def pages(request, page):
     html = f"""
 
     <h1>Page {page}</h1>
-    <h2>Session {page}</h2>
+    <h2>Unit {page}</h2>
     <a href="/"> << First page </a>
 
     """
