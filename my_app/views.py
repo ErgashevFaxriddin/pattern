@@ -1,11 +1,9 @@
-from django.shortcuts import render
 from django.http import HttpResponse
 
-# Create your views here.
 
 def first_view(request):
     html = """
-    
+
     <h1>Hello Django\nHow're you Django</h1>
     <h2>Main</h2>
     <a href="second/"> second page >> </a>
@@ -13,13 +11,24 @@ def first_view(request):
     """
     return HttpResponse(html)
 
+
 def second_view(request):
     html = """
-    
-    <h1>Second page</h1>
-    <h2>Second session</h2>
-    <a href="/"> << First page </a>
 
+    <h1>Second</h1>
+    <h2>second</h2>
+    <a href="/"> << first page >> </a>
+
+    """
+    return HttpResponse(html)
+
+
+def pages(request, page):
+    html = f"""
+
+    <h1>Page {page}</h1>
+    <h2>Session {page}</h2>
+    <a href="/"> << First page </a>
 
     """
     return HttpResponse(html)
